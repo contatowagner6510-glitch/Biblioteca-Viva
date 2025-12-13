@@ -2,62 +2,71 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box; 
-    
-}
-:root{
-    --cor-primaria: #ffedcf;
-    --cor-secundaria: #7c5c42;
-    --cor-terciaria: #e76f51;
-    --cor-quaternaria: #2a9d8f;
-    --cor-quintenaria: #264653;
+    box-sizing: border-box;
+
 }
 
-header.cabecalho{
+:root {
+    --cor-primaria: #ede0c8; /* Creme escuro */
+    --cor-secundaria: #917a5c; /* Bege médio */
+    --cor-terciaria: #a0522d; /* Sienna */
+    --cor-quaternaria: #ebd192; /* Goldenrod */
+    --cor-quintenaria: #744f34; /* SaddleBrown */
+}
+
+header.cabecalho {
     height: 125px;
     font-size: larger;
     justify-content: center;
     display: flex;
-    background-color:var(--cor-primaria);
+    background-color: var(--cor-primaria);
     padding: 15px;
     align-items: center;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
-header.cabecalho img{
-    
-  /* logo  */
+
+header.cabecalho img {
+
+    /* logo  */
     margin-right: 800px;
-    
+
 }
-header.cabecalho ul{
+
+header.cabecalho ul {
     margin-right: 50px;
     display: flex;
     list-style: none;
     align-items: center;
     padding-right: 20px;
-    
+
 }
-header.cabecalho li{
-        text-align: left;
+
+header.cabecalho li {
+    text-align: left;
     display: flex;
     padding-left: 20px;
-    
+
 }
-header.cabecalho a{
-    
+
+header.cabecalho a {
+
     text-decoration: none;
     color: rgb(1, 1, 1);
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     text-align: center;
-    
+
 }
+
 /* barra de pesquisa */
-.busca{
+.busca {
     display: flex;
     align-items: center;
     margin-right: 20px;
-    
+
 }
-header.cabecalho input[type="text"]{
+
+header.cabecalho input[type="text"] {
     margin-left: 20px;
     padding: 10px;
 
@@ -66,43 +75,244 @@ header.cabecalho input[type="text"]{
     color: white;
     font-weight: bold;
     cursor: pointer;
-    
+
 }
 
 /* TEXTOS COMPLEMENTARES */
-section{
+section {
     background-color: var(--cor-primaria);
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     text-align: center;
     gap: 15px;
- ;
-    
+    ;
+
 }
-.texto-complementar{
+
+.texto-complementar {
     height: 450px;
-    background-color:var(--cor-secundaria);
+    background-color: var(--cor-secundaria);
     margin-left: 10px;
-    margin-right: 10px
+    margin-right: 10px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
-.texto-complementar img{
+
+.texto-complementar img {
     margin-top: 15px;
     width: 300px;
     height: 300px;
-    
+
 }
-.texto-complementar h2{
+
+.texto-complementar h2 {
     margin-top: 15px;
     font-size: xx-large;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    
+
 }
-.texto-complementar p{
+
+.texto-complementar p {
     margin-top: 15px;
     font-size: large;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     padding-left: 10px;
     padding-right: 10px;
-    
+    line-height: 1.6;
 }
 
+/* divs da parte "COMO FUNCIONA?" */
+.tutorial {
+    text-align: center;
+    justify-content:baseline;
+    color: rgb(0, 0, 0);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: xx-large;
+    background-color: var(--cor-quaternaria)
+}
+
+.secao-tutorial {
+    margin: 40px;
+    margin-inline-end: 40px;
+
+}
+
+.texto-tutorial {
+    height: 450px;
+    background-color: var(--cor-secundaria);
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.texto-tutorial img {
+    margin-top: 15px;
+    width: 300px;
+    height: 300px;
+
+}
+
+.texto-tutorial h2 {
+    margin-top: 15px;
+    font-size: xx-large;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Verdana, sans-serif;
+    color: white;
+
+}
+
+.texto-tutorial p {
+    margin-top: 15px;
+    font-size: large;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Verdana, sans-serif;
+    padding-left: 10px;
+    padding-right: 10px;
+    color: white;
+    line-height: 1.6;
+}
+
+/* cards e slider de livros */
+
+.trilhos {
+    text-align: center;
+    color: rgb(169, 169, 169);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: xx-large;
+    background-color: var(--cor-quintenaria);
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    margin-top: 20px;
+
+}
+
+section.section-movie {
+    background-color: var(--cor-quintenaria);
+    padding: 20px 0;
+    margin-bottom: 40px;
+    display: block;
+}
+
+.slider-container-movie,
+.slider-container {
+    position: relative;
+    overflow: hidden;
+    width: 1750px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    height: auto;
+}
+
+.slider-control {
+    overflow: hidden;
+    width: 100%;
+}
+
+.slider {
+    display: flex;
+    gap: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* CARDS PADRÃO*/
+.card,
+.card-movie {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    flex: 0 0 23%;
+    background-color: white;
+    width: 1500px;
+    text-align: center;
+    border-radius: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    overflow: hidden;
+    ;
+}
+
+.title-container {
+    text-align: center;
+    margin-top: 5px;
+}
+
+.grid-novid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+}
+
+.nov-img {
+    margin-top: 15px;
+    text-align: center;
+    margin-left: 15px;
+}
+
+.nov-txt {
+    margin-left: 70px;
+    margin-right: 15px;
+}
+
+/* FIM NOVIDADES */
+
+/* CARDS */
+
+
+button {
+    border: none;
+    align-content: center;
+    ;
+    color: white;
+    background-color: #b41111;
+    text-align: center;
+    cursor: pointer;
+    width: 100px;
+    font-size: 18px;
+}
+
+button:hover,
+a:hover {
+    opacity: 0.7;
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--cor-quintenaria);
+    color: var(--cor-primaria);
+    padding: 20px;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.footer-item {
+    display: inline-block;
+    margin: 0 20px;
+    vertical-align: top;
+}
+
+.footer-item ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-item h4 {
+    margin-bottom: 10px;
+    font-size: large;
+}
+
+.footer-item a {
+    color: var(--cor-primaria);
+    text-decoration: none;
+    font-size: medium;
+}
+
+.footer-item a:hover {
+    opacity: 0.7;
+}
+
+footer p {
+    margin-top: 20px;
+    font-size: small;
+}
